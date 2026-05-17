@@ -99,8 +99,3 @@ tabla3 = generarTabla(range(1000, 10001, 1000))
 print(tabla1)
 print(tabla2)
 print(tabla3)
-
-
-NN = range(10, 1001, 10)
-graficar(NN)
-
